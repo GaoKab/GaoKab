@@ -2,6 +2,8 @@
 
 **Founder, [DustOff Reset](https://dustoffreset.com)** — helping organizations adopt AI at the speed their people can actually absorb.
 
+*AI adoption · change management · digital transformation · workflow redesign · enablement & training*
+
 Most AI adoption fails in the gap between the tools and the humans: workflows that never got redesigned, capacity that quietly erodes, usage dashboards that say "adopted" while the real work routes around the system. I work in that gap — audits, work redesign, and the software to support it. Most of what I build lives here.
 
 ## What I'm building
@@ -18,7 +20,7 @@ Most AI adoption fails in the gap between the tools and the humans: workflows th
 
 ## Background
 
-Strategic design (MS, Parsons School of Design) · certified Workshopper Master · taught design subjects under IDEO U · now building at the intersection of AI adoption and human capacity.
+Strategic design (MS, Parsons School of Design) · designed and led workshops and trainings under IDEO U · certified Workshopper Master · now working at the intersection of AI adoption, change management, and human capacity.
 
 ## Contact
 
