@@ -16,7 +16,8 @@ Most AI adoption fails in the gap between the tools and the humans: workflows th
 ## Open source
 
 - **[Hear the Customer](https://github.com/GaoKab/user-research-skill)** — a customer-research skill for AI agents: plan studies, run conversations that move the needle, and synthesize what you heard into evidence-backed reports. MIT-licensed.
-- **[The-Skill-Seeker-Lab](https://github.com/GaoKab/The-Skill-Seeker-Lab)** — AI-powered skill recommendation chatbot for personalized learning (Python).
+- **[NodeRail](https://github.com/Noderail/noderail-mcp)** — a Model Context Protocol server for knowledge governance: versioned knowledge nodes with provenance, lineage tracking, and trust-status evaluation, so an AI assistant can tell you not just what it found but who wrote it, which version is canonical, and whether it has been reviewed. MIT-licensed, published on npm as [`noderail-mcp`](https://www.npmjs.com/package/noderail-mcp).
+- **[The-Skill-Seeker-Lab](https://github.com/GaoKab/The-Skill-Seeker-Lab)** — AI-powered skill recommendation chatbot for personalized learning (Python). Early experiment.
 
 ## Background
 
